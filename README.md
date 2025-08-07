@@ -4,4 +4,4 @@ A framework for orchestrating neural networks in Rust
 
 ## Updates
 
-Commit 2
+Commit 4
